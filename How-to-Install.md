@@ -1,4 +1,4 @@
-**Interested to run Ririko AI in your Discord servers?**
+### Requirements
 
 Before starting, you'll need a couple of things:
 1. Of course, your own Discord bot tokens. Create a bot here if you still didn't have one: [Discord Developer Portal — My Applications](https://discord.com/developers/applications). Create a new application, and bot for the new application. 

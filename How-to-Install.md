@@ -4,7 +4,7 @@
 ### Requirements
 Before starting, you'll need a couple of things:
 1. Install these software into your server/pc: 
-   - [node.js LTS](https://nodejs.org/en/download)
+   - [node.js LTS](https://nodejs.org/en/download) - or in Ubuntu Linux, use `apt install npm`
    - [git](https://git-scm.com/download/win)
    - npx - by entering this into Command Prompt `npm install -g npx` after installing node.js
 2. Of course, your own Discord bot tokens. Create a bot here if you still didn't have one: [Discord Developer Portal — My Applications](https://discord.com/developers/applications). Create a new application, and bot for the new application. 

@@ -39,14 +39,14 @@ Install the dependencies (including the dev dependencies):
   npm install --dev
 ```
 
-**Step 3: Configure settings**
-⚠️ These things are super important: ⚠️
-1. Copy the file `config.example.js` into `config.js` - You can set your AI chatbot personality in this file. This is your primary configuration file.
-2. You need to copy the file `.env.example`  into `.env`  - The .env file contains mostly required settings like your bot token, bot ID number, prefix, owner IDs etc.
-3. Fill in the config files. Check the configs and make sure they are correct.
-4. (Upgrading) If you are upgrading from older version to a new major version (like 0.4 to 0.5 or 1.0.0 to 2.0.0), big chances the config files need to be re-copied. Repeat step 1-3 above.
+**Step 3: Configure settings - Using Web Installer**
+1. Copy `.env.example` into `.env`
+2. Run the bot to open the Web Installer `npm run start:dev`
+3. Follow the tutorial on the Web Installer
 
-Also good to note that `.env` file will override `config.js` file (for deployments)
+Alternatively, you can also configure the config file manually, by copying `config.example.js` into `config.js`.
+
+Also good to note that `.env` file will override `config.js` file (for deployments). Upgrading to a major version (e.g from 0.13.0 to 0.14.0) will require a reconfiguration. 
 
 **Step 4: Start the server**
 ```bash

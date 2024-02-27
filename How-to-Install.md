@@ -5,7 +5,7 @@
 Before starting, you'll need a couple of things:
 1. Install these software into your server/pc: 
    - [node.js LTS](https://nodejs.org/en/download) - or in Ubuntu Linux, use `apt install npm`
-   - [git](https://git-scm.com/download/win)
+   - [git](https://git-scm.com/download/win) - or in Ubuntu Linux, use `apt install git`
    - npx - by entering this into Command Prompt `npm install -g npx` after installing node.js
 2. Of course, your own Discord bot tokens. Create a bot here if you still didn't have one: [Discord Developer Portal — My Applications](https://discord.com/developers/applications). Create a new application, and bot for the new application. 
 3. Your own OpenAI or NLPCloud API keys. Get OpenAI key here: [Sign Up for OpenAI)](https://platform.openai.com/signup?launch) OR NLPcloud [Sign Up for NLPCloud)](https://nlpcloud.com/home/register)

@@ -1,4 +1,4 @@
-| Dashboard and installer coming soon ⭐ might make your life a bit easier 😊 |
+| Web Installer is now out ⭐ might make your life a bit easier 😊 |
 | --- |
 
 ### Requirements

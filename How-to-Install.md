@@ -48,11 +48,22 @@ Alternatively, you can also configure the config file manually, by copying `conf
 
 Also good to note that `.env` file will override `config.js` file (for deployments). Upgrading to a major version (e.g from 0.13.0 to 0.14.0) will require a reconfiguration. 
 
-**Step 4: Start the server**
+**Step 4: FFMPEG for Linux users**
+FFMPEG is required to be installed manually on Linux-based distros.
+Please follow these steps to get the Music bot working: (For Ubuntu/Debian based distros)
+
+```bash
+apt install ffmpeg
+npm uninstall ffmpeg-static
+npm uninstall ffmpeg
+npm update
+```
+
+**Step 5: Start the server**
 ```bash
   npm run start
 ```
-Generally, if you've reached to this point, the bot should work already, but that. It is also advisable to run the bot in production mode:
+Generally, if you've reached to this point, the bot should work already. It is also advisable to run the bot in production mode:
 ```bash
 npm run build
 npm run start:prod

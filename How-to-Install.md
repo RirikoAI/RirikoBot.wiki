@@ -16,7 +16,7 @@ Before starting, you'll need a couple of things:
 8. (non-optional) A little bit of patience. Keep calm and learn to ask for help. Read the instructions properly, ⚠️ DO NOT SKIP A SINGLE PART. No matter how smart you think you are⚠️
 
 ### Download and Setup
-**Step 1: Clone the project**
+#### Step 1: Clone the project
 There are two choices to download the files. Use the git command. Skip this if you already have the files.
 ```bash
   git clone https://github.com/RirikoAI/RirikoBot.git
@@ -28,7 +28,7 @@ Use the npx command:
 ```
 **OR** Just download the zip files from the releases page: [Releases · RirikoAI/RirikoBot (github.com)](https://github.com/RirikoAI/RirikoBot/releases)
 
-**Step 2: Go to the project directory and install the dependencies**
+#### Step 2: Go to the project directory and install the dependencies
 Open your command prompt and change directory to where you downloaded / cloned Ririko:
 ```bash
   cd RirikoBot
@@ -39,7 +39,7 @@ Install the dependencies (including the dev dependencies):
   npm install --dev
 ```
 
-**Step 3: Configure settings - Using Web Installer**
+#### Step 3: Configure settings - Using Web Installer
 1. Copy `.env.example` into `.env`
 2. Run the bot to open the Web Installer `npm run start:dev`
 3. Follow the tutorial on the Web Installer
@@ -48,7 +48,7 @@ Alternatively, you can also configure the config file manually, by copying `conf
 
 Also good to note that `.env` file will override `config.js` file (for deployments). Upgrading to a major version (e.g from 0.13.0 to 0.14.0) will require a reconfiguration. 
 
-**Step 4: FFMPEG for Linux users**
+#### Step 4: FFMPEG for Linux users
 FFMPEG is required to be installed manually on Linux-based distros.
 Please follow these steps to get the Music bot working: (For Ubuntu/Debian based distros)
 
@@ -59,7 +59,7 @@ npm uninstall ffmpeg
 npm update
 ```
 
-**Step 5: Start the server**
+#### Step 5: Start the server
 ```bash
   npm run start
 ```

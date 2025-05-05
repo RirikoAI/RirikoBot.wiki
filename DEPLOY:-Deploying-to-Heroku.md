@@ -43,7 +43,7 @@ ENV DEFAULT_PREFIX=!
 ENV DATABASE_TYPE=better-sqlite3
 ENV DATABASE_NAME=/app/data/ririko.db
 
-CMD ["npm", "start"]
+CMD ["sh", "-c", "npm run migration:run && npm run seed:run && npm run start:prod"]
 ```
 
 _Note_: Heroku assigns a dynamic port to your application, accessible via the `$PORT` environment variable. Ensure your application uses this variable to bind the server.

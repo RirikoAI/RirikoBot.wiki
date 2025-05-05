@@ -1,7 +1,7 @@
 ### Using docker-compose.yml
 This is only meant for development tasks. It is recommended to use the prebuilt image [here](https://github.com/RirikoAI/RirikoBot)
 
-Edit the `docker-compose.yml` file to set your environment variables:
+Copy the `docker-compose.example.yml` into `docker-compose.yml`. Edit the `docker-compose.yml` file to set your environment variables:
 
 ```yaml
 environment:

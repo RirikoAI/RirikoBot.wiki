@@ -1,3 +1,3 @@
 Welcome to the RirikoBot wiki!
 
-[TUTORIAL: How to install](https://github.com/RirikoAI/RirikoBot/wiki/How-to-Install)
+Please look at the right side and choose any relevant page you want to see

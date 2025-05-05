@@ -90,9 +90,10 @@ heroku ps:scale web=1 -a ririko-bot
 ```
 
 ### 11. Monitor Logs
+To ensure the bot is running correctly:
 
 ```bash
-To ensure the bot is running correctly:
+heroku logs --tail -a ririko-bot
 ```
 
 

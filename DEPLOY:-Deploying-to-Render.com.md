@@ -10,7 +10,7 @@ Render is a cloud platform that simplifies application deployment, that includes
 3. DISCORD_BOT_TOKEN: Get it from Discord developers portal, Settings > Bot > Token
 4. DISCORD_APPLICATION_ID: Get it from Settings > General Information > Application ID
 
-That's it! Click on the "Deploy Blueprint" to get started
+That's it! Click on the "Deploy Blueprint" to deploy Ririko AI on Render. The build process will take some time. Be patience, relax and get a cup of tea or something.
 
 ## Estimated Cost:
 ![image](https://github.com/user-attachments/assets/0d891ff8-8729-48a8-93a1-4cfbfc227721)

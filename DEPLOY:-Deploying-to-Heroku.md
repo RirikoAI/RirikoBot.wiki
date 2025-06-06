@@ -4,7 +4,7 @@ This guide provides step-by-step instructions to deploy the `ririkoai/ririkobot`
 
 | ⚠️ Important Note: | Playing Youtube links will not work in Heroku |
 | ------------ | ----------- |
-|  Fix:| Set DISABLE_YOUTUBE to "true" |
+|  Fix:| Set DISABLE_YOUTUBE to "true" to keep playing music via Soundcloud and others |
 
 ## 📋 Prerequisites
 

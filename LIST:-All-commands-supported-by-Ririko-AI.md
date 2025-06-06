@@ -51,6 +51,7 @@
 - `memberinfo` - Get info of yourself or a member  
 - `prefix` - Set prefix for this Discord server  
 - `welcomer` - Manage the welcomer settings  
+- `setup-avc` - Setup auto voice channel
 
 ## Moderation
 - `admin-note` - Notes for a user readable only by admins  

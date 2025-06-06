@@ -3,8 +3,8 @@
 This guide provides step-by-step instructions to deploy the `ririkoai/ririkobot` Discord bot on Heroku using Docker.
 
 | ⚠️ Important Note: | Playing Youtube links will not work in Heroku |
-| ------------ | ----------- |
-|  Fix:| Set DISABLE_YOUTUBE to "true" to keep playing music via Soundcloud and others |
+| ------------: | :----------- |
+|  Fix: | Set DISABLE_YOUTUBE to "true" to keep playing music via Soundcloud and others |
 
 ## 📋 Prerequisites
 
@@ -84,6 +84,7 @@ Replace `your_discord_bot_token` and `your_discord_application_id` with your act
 ```bash
 heroku config:set DISCORD_BOT_TOKEN=your_discord_bot_token \
 DISCORD_APPLICATION_ID=your_discord_application_id \
+DISABLE_YOUTUBE=true \
 -a ririko-bot
 ```
 

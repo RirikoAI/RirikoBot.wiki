@@ -1,3 +1,6 @@
+| ⚠️ Important Note: | Playing Youtube links will not work in Heroku |
+| ------------------- | --------------------------------------------- |
+
 ## 🚀 Deploying Ririko Discord Bot on Heroku with Docker
 
 This guide provides step-by-step instructions to deploy the `ririkoai/ririkobot` Discord bot on Heroku using Docker.

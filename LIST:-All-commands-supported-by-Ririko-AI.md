@@ -37,6 +37,7 @@
 - `get-avatar` - Get the avatar of a user  
 - `help` - Display help message  
 - `ping` - Display time I took to reply to this request  
+- `freegames` - Get alerts about free games from Epic and Steam
 
 ## Giveaway
 - `giveaway-create` - Create giveaways  
@@ -82,9 +83,11 @@
 
 ## Stablediffusion
 - `imagine` - Imagine a world of possibilities limited only by your imagination  
+- `setup-stablediffusion-api` - Setup StableDiffusion API (via Replicate.com) - set the BOT_OWNER_ID or this wont work
 - `stablediffusion-model` - Set the StableDiffusion model to use  
 
 ## Twitch
+- `setup-twitch-api` - Setup Twitch API - set the BOT_OWNER_ID or this wont work
 - `setup-twitch` - Setup Twitch notification channel on your server  
 - `subscribe` - Get notified for Twitch streams  
 - `twitch-status` - Check the Twitch subscriptions and channel on your server  

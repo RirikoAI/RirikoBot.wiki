@@ -37,6 +37,7 @@
 - `get-avatar` - Get the avatar of a user  
 - `help` - Display help message  
 - `ping` - Display time I took to reply to this request  
+- `reminder` - Set a reminder for yourself
 - `freegames` - Get alerts about free games from Epic and Steam
 
 ## Giveaway

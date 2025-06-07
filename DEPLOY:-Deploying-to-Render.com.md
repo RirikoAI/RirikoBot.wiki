@@ -17,4 +17,4 @@ That's it! Click on the "Deploy Blueprint" to deploy Ririko AI on Render. The bu
 
 Breakdowns:
 1. Services: the Ririko AI application itself, it will run 24/7 as a "service", so we have to use the **_Starter_** plan that costs $7
-2. Disks: we'll use 1GB persistent disk for the sqlite database (so we don't lose our data on every upgrades in the future), costs about $0.25
+2. Disks: we'll use 1GB persistent disk for the sqlite database so we don't lose our data on every upgrades in the future, costs about $0.25

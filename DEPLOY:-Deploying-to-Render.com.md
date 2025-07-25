@@ -10,9 +10,9 @@ Render is a cloud platform that simplifies application deployment, that includes
 3. DISCORD_BOT_TOKEN: Get it from Discord developers portal, Settings > Bot > Token
 4. DISCORD_APPLICATION_ID: Get it from Settings > General Information > Application ID
 5. BOT_OWNER_ID: Your Discord user ID, so the bot knows you're the owner
-6. AI_SERVICE_TYPE: Insert `google_ai`. We recommend trying Google AI since they offer free AI models
-7. AI_SERVICE_API_KEY: Get the api key here: https://aistudio.google.com/apikey
-8. AI_SERVICE_DEFAULT_MODEL: For google_ai, use gemini-2.0-flash
+6. AI_SERVICE_TYPE (Optional): Insert `google_ai`. We recommend trying Google AI since they offer free AI models
+7. AI_SERVICE_API_KEY (Optional): Get the api key here: https://aistudio.google.com/apikey
+8. AI_SERVICE_DEFAULT_MODEL (Optional): For google_ai, use gemini-2.0-flash
 
 That's it! Click on the "Deploy Blueprint" to deploy Ririko AI on Render. The build process will take some time. Be patience, relax and get a cup of tea or something.
 

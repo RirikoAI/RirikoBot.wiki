@@ -48,6 +48,8 @@
 - `giveaway-reroll` - Reroll a giveaway  
 
 ## Guild
+- `create-reaction-role` - Create a reaction role system for a message
+- `reaction-roles` - List all reaction roles in the guild and optionally remove one
 - `farewell` - Configure the farewell message  
 - `guildinfo` - Get info of the guild  
 - `memberinfo` - Get info of yourself or a member  

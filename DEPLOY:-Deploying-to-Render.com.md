@@ -1,5 +1,5 @@
 ## Deploying to Render
-Render is a cloud platform that simplifies application deployment, that includes deploying Ririko AI. They have made it so easy to deploy that all it takes is you clicking the button below and few text fields and you'll be up in no time.
+Render is a cloud platform that simplifies application deployment, that includes deploying Ririko AI. They have made it so easy to deploy that all it takes is you clicking the button below and inserting into few text fields and you'll be up in no time.
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2FRirikoAI%2FRirikoBot)
 

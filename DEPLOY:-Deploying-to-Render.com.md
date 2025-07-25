@@ -26,4 +26,4 @@ Breakdowns:
 ## Note about AI
 You can sign up for Google AI here and get the API key: https://aistudio.google.com/apikey. Then you can use the `gemini-2.0-flash` for free, and it requires no billing information too.
 
-If you want to use some other AI provides, [read more here](https://github.com/RirikoAI/RirikoBot/blob/master/src/ai/README.md).
+If you want to use some other AI providers, [read more here](https://github.com/RirikoAI/RirikoBot/blob/master/src/ai/README.md).
